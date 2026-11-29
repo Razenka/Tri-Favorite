@@ -1,0 +1,49 @@
+# Build output
+build/
+bin/
+obj/
+out/
+dist/
+release/
+debug/
+
+# XMake
+.xmake/
+
+# CLibDT
+.clibdt/
+clibdt/
+.clibdt-operation.lock
+
+# Compiled files
+*.dll
+*.exe
+*.lib
+*.pdb
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+
+# IDE files
+.vs/
+.idea/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
