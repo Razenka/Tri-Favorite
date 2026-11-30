@@ -31,7 +31,7 @@ or
 - Favorites menu: filtered out
 🟢 Green Favorite
 
-" Green Favorite” protects items from being sold, dropped, disarmed, or disenchanted. At the same time, it remains visible in the standard favorites menu.
+"Green Favorite” protects items from being sold, dropped, disarmed, or disenchanted. At the same time, it remains visible in the standard favorites menu.
 
 - Selling: protected
 - Dropping: protected
